@@ -1,54 +1,37 @@
-# parity-outlier-vue
+# Parity Outlier Detector - Vue 3 Assessment
 
-This template should help get you started developing with Vue 3 in Vite.
+This project is a Vue 3 application built to efficiently detect a single parity outlier in a given array of integers. It was developed with a strong focus on clean architecture, performance, and SOLID principles.
 
-## Recommended IDE Setup
+## 🚀 Features & Architecture
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+- **Framework:** Vue 3 (Composition API, `<script setup>`) powered by Vite.
+- **Language:** TypeScript for strict type checking and better developer experience.
+- **SOLID Principles:** The core business logic (outlier detection algorithm) is strictly separated from the UI components (`src/utils/findOutlier.ts`), adhering to the Single Responsibility Principle.
+- **Performance:** The algorithm uses an early-exit strategy (O(N) time complexity) and determines the array's majority parity by inspecting only the first 3 elements.
+- **Testing:** Unit tests implemented with Vitest to ensure the algorithm handles all edge cases (including negative numbers and invalid inputs).
 
-## Recommended Browser Setup
+---
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+## 💻 Project Setup (How to run the app)
 
-## Type Support for `.vue` Imports in TS
+To run this project locally on your machine, follow these steps:
 
-TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) to make the TypeScript language service aware of `.vue` types.
-
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
-
-```sh
+### 1. Install dependencies
+```bash
 npm install
 ```
 
-### Compile and Hot-Reload for Development
-
-```sh
+### 2. Compile and Hot-Reload for Development
+```bash
 npm run dev
 ```
+*The application will be available in your browser (usually at http://localhost:5173).*
 
-### Type-Check, Compile and Minify for Production
+---
 
-```sh
-npm run build
-```
+## 🧪 Running Unit Tests
 
-### Run Unit Tests with [Vitest](https://vitest.dev/)
-
-```sh
+To verify the core algorithm against the provided edge cases, run the test suite:
+```bash
 npm run test:unit
-```
-
-### Lint with [ESLint](https://eslint.org/)
-
-```sh
-npm run lint
 ```
